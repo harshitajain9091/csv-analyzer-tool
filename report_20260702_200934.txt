@@ -1,0 +1,84 @@
+============================================================
+📊 CSV ANALYSIS REPORT
+============================================================
+
+📁 File: sample.csv
+📅 Generated: 2026-07-02 20:09:30
+
+📊 Total Rows: 10
+📋 Total Columns: 5
+📌 Column Names: Name, Age, City, Salary, JoinDate
+
+============================================================
+📋 COLUMN ANALYSIS
+============================================================
+
+► Column: Name
+  ──────────────────
+  • Data Type: STRING
+  • Null/Blank Count: 0 / 10 (0.0%)
+  • Unique Values: 10
+  • Top 5 Most Frequent Values:
+    → Alice (1 times, 10.0%)
+    → Bob (1 times, 10.0%)
+    → Charlie (1 times, 10.0%)
+    → Diana (1 times, 10.0%)
+    → Eve (1 times, 10.0%)
+
+► Column: Age
+  ──────────────────
+  • Data Type: FLOAT/NUMBER
+  • Null/Blank Count: 0 / 10 (0.0%)
+  • Unique Values: 10
+  • Top 5 Most Frequent Values:
+    → 30 (1 times, 10.0%)
+    → 25 (1 times, 10.0%)
+    → 35 (1 times, 10.0%)
+    → 28 (1 times, 10.0%)
+    → 32 (1 times, 10.0%)
+
+► Column: City
+  ──────────────────
+  • Data Type: STRING
+  • Null/Blank Count: 0 / 10 (0.0%)
+  • Unique Values: 5
+  • Top 5 Most Frequent Values:
+    → New York (3 times, 30.0%)
+    → Los Angeles (2 times, 20.0%)
+    → Chicago (2 times, 20.0%)
+    → San Francisco (2 times, 20.0%)
+    → Boston (1 times, 10.0%)
+
+► Column: Salary
+  ──────────────────
+  • Data Type: FLOAT/NUMBER
+  • Null/Blank Count: 0 / 10 (0.0%)
+  • Unique Values: 10
+  • Top 5 Most Frequent Values:
+    → 75000 (1 times, 10.0%)
+    → 68000 (1 times, 10.0%)
+    → 82000 (1 times, 10.0%)
+    → 71000 (1 times, 10.0%)
+    → 90000 (1 times, 10.0%)
+
+► Column: JoinDate
+  ──────────────────
+  • Data Type: DATE
+  • Null/Blank Count: 0 / 10 (0.0%)
+  • Unique Values: 10
+  • Top 5 Most Frequent Values:
+    → 2020-01-15 (1 times, 10.0%)
+    → 2021-03-20 (1 times, 10.0%)
+    → 2019-07-10 (1 times, 10.0%)
+    → 2022-02-01 (1 times, 10.0%)
+    → 2020-11-05 (1 times, 10.0%)
+
+============================================================
+📈 SUMMARY STATISTICS
+============================================================
+  • Total Cells: 50
+  • Total Null/Blank Cells: 0
+  • Data Completeness: 100.0%
+
+============================================================
+Report generated on 2026-07-02 20:09:30
